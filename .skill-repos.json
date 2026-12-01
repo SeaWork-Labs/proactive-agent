@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "将 AI 代理从任务执行者转变为能够预见需求、持续优化的主动伙伴。现已支持 WAL Protocol、Working Buffer、Autonomous Crons 及经过实战验证的模式。属于 Hal Stack 🦞。"
+}
